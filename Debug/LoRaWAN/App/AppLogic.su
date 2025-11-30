@@ -1,0 +1,9 @@
+../LoRaWAN/App/AppLogic.c:27:6:AppLogic_Uplink	32	static
+../LoRaWAN/App/AppLogic.c:134:6:AppLogic_RestartTimer	8	static
+../LoRaWAN/App/AppLogic.c:143:19:Flash_Write32	32	static
+../LoRaWAN/App/AppLogic.c:103:6:AppLogic_SaveNvmContext	16	static
+../LoRaWAN/App/AppLogic.c:80:6:AppLogic_SetReportPeriod	24	static
+../LoRaWAN/App/AppLogic.c:62:6:AppLogic_Downlink	24	static
+../LoRaWAN/App/AppLogic.c:174:10:Flash_Read32	0	static
+../LoRaWAN/App/AppLogic.c:118:6:AppLogic_RestoreNvmContext	16	static
+../LoRaWAN/App/AppLogic.c:93:6:AppLogic_LinkTimer	24	static

@@ -1,0 +1,12 @@
+../Drivers/BSP/STM32WLxx_Nucleo/stm32wlxx_nucleo.c:247:1:BSP_ADC_ReadChannels	4
+../Drivers/BSP/STM32WLxx_Nucleo/stm32wlxx_nucleo.c:113:10:BSP_GetVersion	1
+../Drivers/BSP/STM32WLxx_Nucleo/stm32wlxx_nucleo.c:140:9:BSP_PB_Init	4
+../Drivers/BSP/STM32WLxx_Nucleo/stm32wlxx_nucleo.c:192:9:BSP_PB_DeInit	1
+../Drivers/BSP/STM32WLxx_Nucleo/stm32wlxx_nucleo.c:209:9:BSP_PB_GetState	1
+../Drivers/BSP/STM32WLxx_Nucleo/stm32wlxx_nucleo.c:219:6:BSP_PB_IRQHandler	1
+../Drivers/BSP/STM32WLxx_Nucleo/stm32wlxx_nucleo.c:233:13:BSP_PB_Callback	1
+../Drivers/BSP/STM32WLxx_Nucleo/stm32wlxx_nucleo.c:599:13:BUTTON_SW1_EXTI_Callback	1
+../Drivers/BSP/STM32WLxx_Nucleo/stm32wlxx_nucleo.c:288:1:BSP_RAK5005_GetBatteryLevel	2
+../Drivers/BSP/STM32WLxx_Nucleo/stm32wlxx_nucleo.c:560:11:BSP_RAK5005_Relay_On	1
+../Drivers/BSP/STM32WLxx_Nucleo/stm32wlxx_nucleo.c:573:1:BSP_RAK5005_Relay_Off	1
+../Drivers/BSP/STM32WLxx_Nucleo/stm32wlxx_nucleo.c:520:1:BSP_RAK5005_Init	1

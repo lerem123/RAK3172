@@ -1,0 +1,9 @@
+../Core/Src/syscalls.c:17:5:_write	1
+../Core/Src/syscalls.c:23:5:_read	1
+../Core/Src/syscalls.c:29:5:_close	1
+../Core/Src/syscalls.c:33:5:_fstat	1
+../Core/Src/syscalls.c:38:5:_isatty	1
+../Core/Src/syscalls.c:42:5:_lseek	1
+../Core/Src/syscalls.c:46:6:_exit	1
+../Core/Src/syscalls.c:51:5:_kill	1
+../Core/Src/syscalls.c:56:5:_getpid	1
